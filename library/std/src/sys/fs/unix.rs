@@ -1260,6 +1260,7 @@ impl File {
     }
 
     #[cfg(any(
+        target_os = "breenix",
         target_os = "freebsd",
         target_os = "fuchsia",
         target_os = "linux",
@@ -1272,6 +1273,7 @@ impl File {
     }
 
     #[cfg(not(any(
+        target_os = "breenix",
         target_os = "freebsd",
         target_os = "fuchsia",
         target_os = "linux",
@@ -1283,6 +1285,7 @@ impl File {
     }
 
     #[cfg(any(
+        target_os = "breenix",
         target_os = "freebsd",
         target_os = "fuchsia",
         target_os = "linux",
@@ -1295,6 +1298,7 @@ impl File {
     }
 
     #[cfg(not(any(
+        target_os = "breenix",
         target_os = "freebsd",
         target_os = "fuchsia",
         target_os = "linux",
@@ -1306,6 +1310,7 @@ impl File {
     }
 
     #[cfg(any(
+        target_os = "breenix",
         target_os = "freebsd",
         target_os = "fuchsia",
         target_os = "linux",
@@ -1326,6 +1331,7 @@ impl File {
     }
 
     #[cfg(not(any(
+        target_os = "breenix",
         target_os = "freebsd",
         target_os = "fuchsia",
         target_os = "linux",
@@ -1340,6 +1346,7 @@ impl File {
     }
 
     #[cfg(any(
+        target_os = "breenix",
         target_os = "freebsd",
         target_os = "fuchsia",
         target_os = "linux",
@@ -1360,6 +1367,7 @@ impl File {
     }
 
     #[cfg(not(any(
+        target_os = "breenix",
         target_os = "freebsd",
         target_os = "fuchsia",
         target_os = "linux",
@@ -1374,6 +1382,7 @@ impl File {
     }
 
     #[cfg(any(
+        target_os = "breenix",
         target_os = "freebsd",
         target_os = "fuchsia",
         target_os = "linux",
@@ -1386,6 +1395,7 @@ impl File {
     }
 
     #[cfg(not(any(
+        target_os = "breenix",
         target_os = "freebsd",
         target_os = "fuchsia",
         target_os = "linux",
